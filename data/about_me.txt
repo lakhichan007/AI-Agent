@@ -1,0 +1,62 @@
+# My Car – Vehicle Information
+
+## 1. Owner Details
+Owner Name: Alex
+Location: Jamshedpur, Jharkhand
+Ownership: First Owner
+Primary Usage: Daily commuting
+
+## 2. Basic Vehicle Details
+Manufacturer: Maruti Suzuki India Limited
+Car Model: Swift
+Variant: VXi
+Manufacturing Year: 2022
+Model Year: 2022
+Fuel Type: Petrol
+Transmission: Manual
+Vehicle Type: Hatchback
+Body Color: Pearl Arctic White
+Seating Capacity: 5
+
+## 3. Vehicle Identification Details
+Registration Number: JH05AB1234
+Chassis Number: MA3EJKD1S00234567
+Engine Number: K12MN1234567
+VIN: MA3EJKD1S00234567
+Registration Date: 15 September 2022
+Registration Authority: Jamshedpur, Jharkhand
+Registration Validity: 15 September 2037
+
+## 4. Purchase Information
+Purchase Date: 10 September 2022
+Purchase Price: ₹7,25,000
+Dealer Name: Example Maruti Suzuki Motors
+Dealer Location: Jamshedpur, Jharkhand
+Payment Method: Bank Finance and Down Payment
+Down Payment: ₹2,00,000
+Loan Amount: ₹5,25,000
+Loan Tenure: 5 Years
+
+## 5. Engine and Performance
+Engine Type: K-Series Petrol Engine
+Engine Displacement: 1197 cc
+Maximum Power: Approximately 89 bhp
+Maximum Torque: Approximately 113 Nm
+Transmission: 5-Speed Manual
+Drive Type: Front Wheel Drive
+Fuel Tank Capacity: 37 Litres
+Claimed Mileage: Approximately 22 km/l (variant-dependent)
+
+## 6. Manufacturer Information
+Manufacturer: Maruti Suzuki India Limited
+Headquarters: New Delhi, India
+Country of Origin: India
+Vehicle Category: Passenger Car
+Official Website: https://www.marutisuzuki.com/
+
+## 7. Service and Maintenance History
+
+First Service:
+Date: 15 December 2022
+Odometer: 1,000 km
+Work: General inspection and engine

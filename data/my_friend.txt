@@ -1,0 +1,68 @@
+# Friend Profile
+
+## Basic Information
+Name: Rahul Sharma
+Age: 26
+Date of Birth: 12 March 2000
+Location: Jamshedpur, Jharkhand, India
+Profession: Software Developer
+Experience: 2 years
+
+## Family Details
+
+Father's Name: Amit Sharma
+Father's Occupation: Business Owner
+
+Mother's Name: Sunita Sharma
+Mother's Occupation: Homemaker
+
+Siblings: One elder brother
+Brother's Name: Rohit Sharma
+Brother's Occupation: Mechanical Engineer
+
+## Educational Background
+
+### School Education
+School Name: DAV Public School
+Location: Jamshedpur
+Class 10: Completed in 2014
+Class 12: Completed in 2016
+Stream: Science (Physics, Chemistry, Mathematics)
+
+### College Education
+College Name: National Institute of Technology Jamshedpur
+Degree: Bachelor of Technology
+Branch: Computer Science and Engineering
+Graduation Year: 2020
+
+## Technical Skills
+
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Python
+- Git and GitHub
+- REST API Development
+
+## Professional Experience
+
+Rahul has two years of experience as a Software Developer. He works primarily with the MERN stack and develops web applications, REST APIs, and database-driven systems.
+
+## Hobbies and Interests
+
+- Playing cricket
+- Watching movies
+- Travelling
+- Reading technology blogs
+- Learning programming
+- Playing video games
+
+## Career Goals
+
+- Become a Senior Software Engineer.
+- Improve problem-solving skills.
+- Learn Artificial Intelligence and Machine Learning.
+- Build scalable web applications.
+- Work with international technology companies.

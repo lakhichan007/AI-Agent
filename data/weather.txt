@@ -1,0 +1,71 @@
+Here is the content for `weather.txt`. You can save it inside your Python project's `data` folder.
+
+# Weather Report
+
+## Location
+
+City: New York\
+Country: United States
+
+## Current Weather
+
+Temperature: 24°C\
+Feels Like: 26°C\
+Weather Condition: Partly Cloudy\
+Humidity: 65%\
+Wind Speed: 12 km/h\
+Pressure: 1012 hPa\
+Visibility: 10 km
+
+## Today's Forecast
+
+Morning: Sunny with a temperature of 20°C.\
+Afternoon: Partly cloudy with a temperature of 26°C.\
+Evening: Cloudy with a temperature of 23°C.\
+Night: Clear skies with a temperature of 18°C.
+
+## Weekly Forecast
+
+Monday: Sunny, 25°C\
+Tuesday: Cloudy, 23°C\
+Wednesday: Light Rain, 21°C\
+Thursday: Sunny, 27°C\
+Friday: Partly Cloudy, 26°C\
+Saturday: Thunderstorms, 20°C\
+Sunday: Clear Sky, 24°C
+
+## Weather Advisory
+
+- Carry an umbrella on Wednesday and Saturday.
+- Stay hydrated during the afternoon.
+- Expect moderate winds throughout the week.
+
+## Additional Information
+
+Sunrise: 06:15 AM\
+Sunset: 07:30 PM\
+Air Quality Index (AQI): 45\
+Air Quality: Good
+
+Note: This is fictional sample weather data for programming practice. It is not a real-time weather report.
+
+Suggested project structure:
+
+```
+project/
+│
+├── main.py
+├── tools.py
+├── tool_manager.py
+│
+└── data/
+    ├── python_notes.txt
+    ├── weather.txt
+    └── javascript.txt
+```
+
+You can now test your file-reading tool with:
+
+```
+Explain the weather report from weather.txt
+```

@@ -1,0 +1,44 @@
+# Python Programming – Introduction
+
+Python is a high-level, interpreted, general-purpose programming language created by Guido van Rossum and released in 1991.
+
+Python is popular because of its simple syntax, readability, and extensive library support. It is widely used by beginners and professional developers.
+
+### 1. Features of Python
+
+- Easy to learn: Python has simple and readable syntax.
+- Interpreted: Python code is executed by the Python interpreter.
+- Dynamically typed: Variables do not require explicit type declarations.
+- Object-oriented: Supports classes, objects, inheritance, and polymorphism.
+- Cross-platform: Runs on Windows, Linux, and macOS.
+- Open-source: Freely available for everyone.
+
+### 2. Applications of Python
+
+Python is used in many areas of software development:
+
+1. Web development using Django, Flask, and FastAPI.
+2. Artificial Intelligence and Machine Learning.
+3. Data Science and Data Analysis.
+4. Automation and scripting.
+5. Backend development and REST APIs.
+6. Scientific computing.
+
+### 3. Variables in Python
+
+Variables are used to store data in memory. Python automatically determines the data type based on the assigned value.
+
+```
+name = "John"age = 25salary = 45000.50is_developer = Trueprint(name)print(age)print(salary)print(is_developer)
+```
+
+### 4. Popular Python Libraries
+
+- NumPy – Numerical computing.
+- Pandas – Data analysis.
+- Matplotlib – Data visualization.
+- Django – Web development.
+- FastAPI – API development.
+- PyTorch – Deep learning.
+
+Conclusion: Python is a versatile programming language used in web development, automation, data science, and artificial intelligence. Its readability and extensive ecosystem make it an excellent choice for learning programming.
