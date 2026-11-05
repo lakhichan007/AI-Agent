@@ -9,11 +9,18 @@ client = OpenAI(
     api_key=os.getenv("API_KEY")
 )
 
-
+# Sends the conversation messages to the LLM and generates an AI response.
 def ask_assistant(messages):
     response = client.chat.completions.create(
-        model=os.getenv("MODEL"),
+        model=os.getenv("LLM_MODEL"),
         messages=messages   
     )
-
     return response
+
+# Converts the given text or list of texts into numerical vector representations (embeddings).
+def create_embedding(input):
+    response = client.embeddings.create(
+        model=os.getenv("EMBEDDING_MODEL"),
+        input=input   
+    )
+    return response.data[0].embedding

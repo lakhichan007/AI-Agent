@@ -1,5 +1,9 @@
-from assistant import ask_assistant
+from assistant import ask_assistant,create_embedding
 from tool_manager import execute_tool
+from helper import fetch_documents,cosine_similarity,generate_embedding_documents
+documents = fetch_documents()
+embedded_documents = generate_embedding_documents(documents)
+
 messages = []
 choices ={
     "1":"You are a Teacher.You have to explain in such a way that any dumb can understand",
@@ -22,7 +26,7 @@ while True:
     else:
         break   
 
-messages.append({"role": "system", "content": f"{choices[choice_input]},Reply in max of 100 words."})
+messages.append({"role": "system", "content": f"{choices[choice_input]}"})
 
 # Greeting the user based on the choice made.
 print(f"Hello! I will be your {choices[choice_input].split('.')[0].split(' ')[-1]}. I am here to help you!(Type 'exit' to quit the conversation.)")
@@ -37,8 +41,7 @@ while True:
         print("Goodbye!")
         break
         
-    tool_response  = execute_tool(user_input)
-    
+    tool_response  = execute_tool(user_input,embedded_documents)
     if (tool_response["is_response"]):
         print("Asistant:",tool_response["content"])
         continue     
