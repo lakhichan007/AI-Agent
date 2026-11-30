@@ -1,7 +1,7 @@
 from openai import OpenAI
 from dotenv import load_dotenv
 import os
-
+from mcp_client import *
 load_dotenv()
 
 client = OpenAI(
@@ -24,3 +24,8 @@ def create_embedding(input):
         input=input   
     )
     return response.data[0].embedding
+
+# connect to the MCP server and discover .
+
+def main():
+    client = connect_to_mcp()
